@@ -1,3 +1,5 @@
+> **About this copy:** the extension was created by the [LeetCode team and its contributors](https://github.com/LeetCode-OpenSource/vscode-leetcode) and is used here under the [MIT License](LICENSE). I didn't write it. My own work is the practice code and notes in [`solutions/`](solutions) and [`practice/`](practice).
+
 # LeetCode
 
 > Solve LeetCode problems in VS Code
