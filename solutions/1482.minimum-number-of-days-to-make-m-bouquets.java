@@ -80,7 +80,7 @@
 // @lc code=start
 class Solution {
     public int minDays(int[] bloomDay, int m, int k) {
-        
+        // question is how many bouquets can i make with given k.
     }
 }
 // @lc code=end
